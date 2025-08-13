@@ -4,7 +4,7 @@ import Comodos from '../pages/Comodos'
 import Sala_de_Estar from '../pages/Sala_de_Estar'
 import Cozinha from '../pages/Cozinha'
 import Quarto_de_casal from '../pages/Quarto_de_casal'
-import K from '../pages/Banheiro_da_Suite'
+import Banheiro_da_Suite from '../pages/Banheiro_da_Suite'
 
 export default function AppRoutes() {
   return (
@@ -18,3 +18,4 @@ export default function AppRoutes() {
     </Routes>
   )
 }
+
